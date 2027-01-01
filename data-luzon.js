@@ -15,7 +15,7 @@ why:'手边有什么酸果就用什么：罗望子、番石榴、kamias。美食
 sv:'5 人份 · 75 分钟|Serves 5 · 75 min',
 ing:['猪排骨 1 kg|Pork ribs, 1 kg','青罗望子 300 g，或汤粉 1 包|Green tamarind, 300 g, or 1 packet soup base','番茄 3 个、洋葱 1 个|3 tomatoes and 1 onion','白萝卜 1 根|1 white radish','长豆角 1 把、空心菜 1 把|1 bunch each long beans and water spinach','青长椒 2 根、鱼露适量|2 long green chilies; fish sauce to taste'],
 st:['排骨冷水下锅，煮开后撇去浮沫。|Start the ribs in cold water, bring to a boil and skim.','放番茄和洋葱，小火煮 50 分钟到肉软。|Add tomatoes and onion; simmer 50 minutes until tender.','罗望子另煮软，压出酸汁，过滤后倒进汤里。|Boil the tamarind separately until soft, mash, strain and add the juice to the soup.','先下萝卜，5 分钟后下豆角和青椒。|Add the radish, then the beans and chilies 5 minutes later.','关火前放空心菜，用鱼露调味。|Stir in the water spinach off the heat and season with fish sauce.'],
-src:['Wikipedia · Sinigang|https://en.wikipedia.org/wiki/Sinigang','Doreen Fernandez, Why Sinigang?|https://centerforartandthought.org/work/item/why-sinigang/']});
+src:['Wikipedia · Sinigang|https://en.wikipedia.org/wiki/Sinigang','Philstar · Why Sinigang?|https://www.philstar.com/opinion/2026/01/29/2504153/sarap-essays-filipino-food','Tasting Table|https://www.tastingtable.com/1247195/how-doreen-fernandez-helped-filipino-food-get-the-respect-it-deserves/']});
 D({id:'bulalo',c:'main',k:'folk',ap:1,ll:[121.02,13.95],n:'Bulalo|牛骨髓汤|Beef marrow soup',p:'八打雁省|Batangas',t:'一碗清汤，精华全在骨头里|A clear broth with its treasure inside the bone',
 yr:'年代不详|Date unknown',
 who:'查不到任何一位被记载的发明者。多数资料把它归到南吕宋，尤其是八打雁，也有人说是甲米地。它是养牛人家和路边小馆一锅一锅煮出来的菜。|No inventor is on record. Most sources place it in southern Luzon, above all Batangas, with some naming Cavite too. It grew out of cattle country and roadside kitchens.',
@@ -41,13 +41,13 @@ ing:['猪耳与猪脸肉 800 g|Pig ears and cheek, 800 g','鸡肝 150 g|Chicken 
 st:['猪耳、猪脸加盐和月桂叶煮 60 分钟到软。|Boil the ears and cheek with salt and bay for 60 minutes.','擦干，炭火或高温烤到表面焦脆。|Dry, then grill or broil until charred and crisp.','鸡肝煎熟，和肉一起剁成小丁。|Fry the liver and chop it finely with the meat.','拌入洋葱、辣椒、酱油和小青柠汁。|Toss with onion, chili, soy sauce and calamansi juice.','倒进烧热的铁板，听到滋滋声就上桌。|Tip onto a smoking-hot iron plate and serve while it sizzles.'],
 src:['Wikipedia · Lucia Cunanan|https://en.wikipedia.org/wiki/Lucia_Cunanan','Wikipedia · Sisig|https://en.wikipedia.org/wiki/Sisig','Philstar|https://www.philstar.com/lifestyle/food-and-leisure/2008/04/24/57861/farewell-aling-lucing-sisig-queen','GMA News|https://www.gmanetwork.com/news/lifestyle/food/651699/sisig-with-egg-and-mayo-thanks-but-kapampangans-aren-t-having-any-of-that/story/']});
 D({id:'karekare',c:'main',k:'open',ap:1,ll:[120.63,14.96],n:'Kare-kare|花生炖牛尾|Oxtail in peanut sauce',p:'邦板牙省（有争议）|Pampanga (disputed)',t:'一锅花生酱，四种身世|One peanut stew, four origin stories',
-yr:'年代不详|Date unknown',
-who:'没有公认的发明者。民间多说它来自邦板牙，但研究者 Ruston Banal 翻查档案后，没有找到证据。另外三种说法是：南部摩洛人的 kari；1762 年随英军来到马尼拉的印度士兵想念咖喱；马尼拉人用本地食材仿做咖喱。|There is no agreed inventor. Popular belief says Pampanga, but researcher Ruston Banal searched the archives and found no proof. Other theories credit the kari of the Moro south, homesick Indian soldiers who came with the British in 1762, or Manila cooks imitating curry with local ingredients.',
-why:'几种说法有个共同点：想做咖喱，香料不够，就用花生、烤米和胭脂树籽来补浓度和颜色。|The theories share one idea: curry without the spices, with peanuts, toasted rice and annatto standing in for body and colour.',
+yr:'已知最早食谱见于 1916 年|Earliest known recipe: 1916',
+who:'没有公认的发明者。民间多说它来自邦板牙，但研究者 Ruston Banal 翻查档案后，没有找到证据。另外三种说法是：南部摩洛人的 kari；1762 年随英军来到马尼拉的印度士兵带来了咖喱；Pasig 的他加禄人用本地食材仿做咖喱。|There is no agreed inventor. Popular belief says Pampanga, but researcher Ruston Banal searched the archives and found no proof. Other theories credit the kari of the Moro south, Indian soldiers who came with the British in 1762, or Tagalogs in Pasig imitating curry with local ingredients.',
+why:'几种说法有个共同点：想做咖喱，香料不够，就用花生、烤米和胭脂树籽来补浓度和颜色。1916 年的食谱书《Kusinang Tagalog》里，它的名字就叫 cari。|The theories share one idea: curry without the spices, with peanuts, toasted rice and annatto standing in for body and colour. The 1916 cookbook Kusinang Tagalog simply calls it cari.',
 sv:'6 人份 · 3 小时|Serves 6 · 3 hr',
 ing:['牛尾 1.2 kg、牛肚 400 g|Oxtail, 1.2 kg; tripe, 400 g','无糖花生酱 1 杯|1 cup unsweetened peanut butter','烤香磨碎的米 4 大勺|4 tbsp toasted ground rice','胭脂树籽水 120 ml|Annatto water, 120 ml','茄子、长豆角、香蕉花|Eggplant, long beans, banana blossom','虾酱，上桌时配|Shrimp paste, to serve'],
 st:['牛尾和牛肚煮 2.5 小时到软烂，留汤。|Boil the oxtail and tripe for 2½ hours until soft; keep the broth.','爆香蒜和洋葱，倒入胭脂树籽水。|Fry garlic and onion, then add the annatto water.','加 1 升肉汤和花生酱，搅匀。|Whisk in 1 litre of broth and the peanut butter.','放牛尾、牛肚，撒烤米粉，小火煮到浓稠。|Add the meat and ground rice; simmer until thick.','蔬菜另外焯熟，摆在上面，配炒虾酱。|Top with separately blanched vegetables and serve with sautéed shrimp paste.'],
-src:['Wikipedia · Kare-kare|https://en.wikipedia.org/wiki/Kare-kare','Philippine Information Agency|https://pia.gov.ph/features/2024/04/22/kari-kari-takes-over-filipino-cuisine','SBS|https://www.sbs.com.au/language/filipino/en/article/the-three-origins-of-kare-kare-and-one-aussiefied-lamb-shank-recipe/8i295vbkp']});
+src:['Wikipedia · Kare-kare|https://en.wikipedia.org/wiki/Kare-kare','SBS|https://www.sbs.com.au/language/filipino/en/article/the-three-origins-of-kare-kare-and-one-aussiefied-lamb-shank-recipe/8i295vbkp']});
 D({id:'tocino',c:'main',k:'named',ll:[120.69,15.03],n:'Tocino|甜腌猪肉|Sweet cured pork',p:'邦板牙省圣费尔南多市|San Fernando, Pampanga',t:'帮邻居解决剩肉，帮出一门生意|A neighbour\'s leftover pork became a business',
 yr:'1967 年|1967',by:'Leticia “Lolita” Hizon（Apung Lolet）|Leticia "Lolita" Hizon (Apung Lolet)',
 who:'Leticia Lolita Hizon 本来是小学老师。1967 年，卖猪肉的邻居剩下 5 公斤没卖掉，她帮忙用盐和糖腌了，结果一下子卖光。她由此创办了 Pampanga\'s Best。她 2021 年去世，享年 84 岁。|Leticia Lolita Hizon was an elementary-school teacher. In 1967 a neighbour who sold pork had five kilos left over. She cured it with salt and sugar, and it sold out at once. That led her to found Pampanga\'s Best. She died in 2021 at 84.',
@@ -90,48 +90,48 @@ st:['爆香蒜、姜、洋葱，下五花肉炒到出油。|Fry garlic, ginger a
 src:['Philstar|https://www.philstar.com/food-and-leisure/2026/04/09/2518243/route-inspired-dish-origin-bicol-express','Wikipedia · Bicol express|https://en.wikipedia.org/wiki/Bicol_express','Market Manila|https://www.marketmanila.com/archives/who-invented-the-incendiary-bicol-express']});
 D({id:'laing',c:'main',k:'folk',ll:[123.655,13.18],n:'Laing / Pinangat|椰浆芋叶|Taro leaves in coconut milk',p:'阿尔拜省 Camalig|Camalig, Albay',t:'马荣火山脚下的绿色慢炖|A slow green stew below Mayon Volcano',
 yr:'年代不详|Date unknown',
-who:'没有单一发明者，比科尔史料里也没有它起源的确切记载。在当地它叫 pinangat，Camalig 镇还有专门的 Pinangat 节。|No single inventor, and Bicol\'s histories hold no exact account of its beginnings. Locally it is called pinangat, and the town of Camalig holds a festival for it.',
-why:'比科尔芋头多、椰子多、辣椒也多。当地厨娘说，最早是散着煮在陶锅里，后来才用整张芋叶包成小包。|Bicol has taro, coconuts and chilies in abundance. Local cooks say it was first stewed loose in clay pots, and only later wrapped in whole leaves.',
+who:'没有单一发明者，也没查到起源年代的记载。在比科尔当地，它多叫 pinangat。Camalig 镇以它出名，每年 6 月办 Pinangat 节。|No single inventor, and no record of when it began. In Bicol it is usually called pinangat. The town of Camalig is known for it and holds a Pinangat Festival every June.',
+why:'马荣火山的火山灰土养出了好芋叶和好椰子，再加上比科尔人离不开的辣椒，一起用椰奶慢炖。Camalig 的做法是用整张芋叶包成小包。laing 这个名字，意思是“干枯的叶子”。|Volcanic soil around Mayon grows fine taro leaves and coconuts. Add the chilies Bicol loves and simmer it all in coconut milk. Camalig folds its version into whole-leaf parcels. The word laing means withered leaves.',
 sv:'4 人份 · 75 分钟|Serves 4 · 75 min',
 ing:['干芋叶 100 g|Dried taro leaves, 100 g','椰浆 600 ml、浓椰奶 200 ml|Coconut milk, 600 ml; coconut cream, 200 ml','五花肉 200 g|Pork belly, 200 g','虾酱 2 大勺|2 tbsp shrimp paste','姜、蒜、洋葱|Ginger, garlic, onion','鸟眼椒 5 根|5 bird\'s eye chilies'],
 st:['椰浆、肉、虾酱、姜蒜和洋葱一起煮开。|Bring the coconut milk, pork, shrimp paste, ginger, garlic and onion to a boil.','放入干芋叶，轻轻按进汤里，先不要搅，搅早了容易麻喉咙。|Press the dried leaves into the liquid. Don\'t stir yet; cooks say stirring early makes it itchy.','小火煮 40 分钟，到叶子完全软烂。芋叶必须煮透。|Simmer for 40 minutes until the leaves collapse. Taro leaves must be fully cooked.','加浓椰奶和辣椒，煮到快收干。|Add the coconut cream and chilies; cook until nearly dry.','放凉一点再吃，味道更集中。|Let it cool slightly; the flavour concentrates.'],
-src:['Wikipedia · Laing|https://en.wikipedia.org/wiki/Laing_(food)','Inquirer|https://newsinfo.inquirer.net/?p=698944']});
+src:['Wikipedia · Laing|https://en.wikipedia.org/wiki/Laing_(food)','Dateline Ibalon|https://dateline-ibalon.com/2025/06/camalig-a-town-shaped-by-history-faith-and-nature/','Tourism Promotions Board|https://tpb.gov.ph/events/pinangat-festival/']});
 D({id:'halohalo',c:'sweet',k:'open',ll:[120.983,14.597],n:'Halo-halo|哈啰哈啰冰|Mixed shaved ice',p:'马尼拉 Quiapo|Quiapo, Manila',t:'日本刨冰来到热带，就再也停不下加料|Japanese shaved ice meets the tropics',
 yr:'二战前|Before World War II',
-who:'没有留下发明者的名字。历史学者 Ambeth Ocampo 考证，它的前身是战前日本侨民卖的红豆冰，当时的店叫 mongo-ya。|No inventor\'s name survives. Historian Ambeth Ocampo traces it to the sweet beans on ice sold by Japanese residents before the war, in shops called mongo-ya.',
+who:'没有留下发明者的名字。历史学者 Ambeth Ocampo 考证，它的前身是战前日本侨民卖的甜豆冰：煮甜的 mongo 豆，盖上碎冰、糖和牛奶。这门生意当时叫 mongo-ya。|No inventor\'s name survives. Historian Ambeth Ocampo traces it to a prewar treat sold by Japanese residents: sweetened mongo beans under crushed ice, sugar and milk. The trade was known as mongo-ya.',
 why:'1902 年马尼拉建了制冰厂，附近 Quiapo 的 Quinta 市场有了稳定的冰。战后日侨离开，菲律宾人接手，往里加了紫薯、椰果和焦糖布丁。halo-halo 意思就是“拌一拌”。|An ice plant built in 1902 kept nearby Quinta Market supplied. After the war the Japanese left and Filipinos took over, adding ube, coconut and leche flan. The name means "mix-mix".',
 sv:'2 人份 · 15 分钟|Serves 2 · 15 min',
 ing:['刨冰 4 杯|4 cups shaved ice','淡奶 200 ml|Evaporated milk, 200 ml','甜红豆、椰果、糖渍香蕉各 4 大勺|4 tbsp each sweet beans, nata de coco, candied banana','焦糖布丁 2 块|2 slices leche flan','紫薯冰淇淋 2 球、紫薯泥 2 大勺|2 scoops ube ice cream and 2 tbsp ube jam','炒米花 2 大勺|2 tbsp toasted rice flakes'],
 st:['高杯底部铺红豆、椰果和香蕉。|Layer the beans, nata de coco and banana in tall glasses.','压实一层刨冰，冒出杯口。|Pack with shaved ice, mounded above the rim.','淋淡奶。|Pour over the evaporated milk.','放布丁、紫薯泥和冰淇淋，撒炒米花。|Top with flan, ube jam, ice cream and rice flakes.','吃之前从底往上拌匀。|Mix from the bottom up before eating.'],
-src:['Ambeth Ocampo, Inquirer|https://opinion.inquirer.net/?p=35790','Wikipedia · Halo-halo|https://en.wikipedia.org/wiki/Halo-halo']});
+src:['Ambeth Ocampo, Inquirer|https://opinion.inquirer.net/?p=35790','FilipiKnow|https://filipiknow.net/halo-halo-origin-dessert/','Wikipedia · Halo-halo|https://en.wikipedia.org/wiki/Halo-halo']});
 D({id:'balut',c:'snack',k:'open',ll:[121.068,14.543],n:'Balut|鸭仔蛋|Fertilised duck egg',p:'大马尼拉 Pateros|Pateros, Metro Manila',t:'一座小镇，把鸭蛋孵成了产业|The town that hatched an industry',
-yr:'16 到 19 世纪，说法不一|16th to 19th century; accounts differ',
-who:'一般认为由中国商人带来。有一则华文史料说，18 世纪一位叫 Lao Chuy 的福州人在 Pateros 开始养鸭卖蛋，这个说法没有旁证。|Chinese traders are usually credited with bringing the idea. One Chinese-language history names a man from Fuzhou, Lao Chuy, who raised ducks in Pateros in the 18th century, though nothing else confirms it.',
+yr:'16 世纪到约 1885 年，说法不一|16th century to about 1885; accounts differ',
+who:'一般认为由华人带来，年代对不上：有研究说是 16 世纪的商人，学者 Margaret Magat 说是 1885 年前后。另有一则华文史料说，18 世纪一位叫 Lao Chuy（劉聚）的福州人在 Pateros 开始养鸭，这个说法没有旁证。|The Chinese are usually credited, but the dates clash: one study says traders in the 16th century, while scholar Margaret Magat says around 1885. A Chinese-language history names Lao Chuy, a man from Fuzhou who began raising ducks in Pateros in the 18th century, though nothing else confirms it.',
 why:'Pateros 靠河，适合养鸭，镇名很可能就来自“养鸭人”。受精蛋孵十几天就煮，既不浪费又耐放，夜里提着篮子沿街卖。|Pateros sits on a river good for ducks, and its name probably means "duck raisers". Eggs incubated for a couple of weeks and then boiled were filling, and were sold by night from baskets.',
 sv:'4 人份 · 30 分钟|Serves 4 · 30 min',
 ing:['孵化 14 到 18 天的鸭蛋 8 个|8 duck eggs incubated 14–18 days','盐|Salt','醋 100 ml|Vinegar, 100 ml','红洋葱、辣椒、蒜，切碎|Red onion, chili and garlic, chopped'],
 st:['蛋放进锅里，冷水没过。|Put the eggs in a pot and cover with cold water.','煮开后转小火，煮 25 到 30 分钟，要全熟。|Bring to a boil, then simmer 25 to 30 minutes until fully cooked.','醋、洋葱、辣椒和蒜调成蘸汁。|Mix the vinegar, onion, chili and garlic.','敲开大头，先喝汤汁，再剥壳蘸盐或醋吃。|Crack the wide end, sip the broth, then peel and eat with salt or vinegar.'],
-src:['Journal of Ethnic Foods|https://link.springer.com/10.1186/s42779-019-0020-8','Tulay|https://tulay.ph/?p=3593','Wikipedia · Pateros|https://en.wikipedia.org/wiki/Pateros']});
+src:['Tulay|https://tulay.ph/?p=3593','Tasting Table|https://www.tastingtable.com/1497246/balut-history-filipino-fertilized-duck-eggs/','Wikipedia · Pateros|https://en.wikipedia.org/wiki/Pateros']});
 D({id:'kwekkwek',c:'snack',k:'open',ll:[121.053,14.62],n:'Kwek-kwek|橙皮炸鹌鹑蛋|Orange battered quail eggs',p:'奎松市 Cubao|Cubao, Quezon City',t:'打翻的鸭仔蛋，裹上面糊再来|Dropped eggs, rescued with batter',
 yr:'年代不详|Date unknown',
-who:'流传最广的说法是 Cubao 一位没留下姓名的鸭仔蛋小贩。这是街头传说，没有文献能证实。|The best-known story credits an unnamed balut vendor in Cubao. It is street legend; no record confirms it.',
-why:'据说小贩打翻了蛋，舍不得扔，剥壳裹面糊炸了卖。用鹌鹑蛋的叫 kwek-kwek，用鸡蛋或鸭蛋的叫 tokneneng。|The vendor is said to have dropped the eggs, peeled them, battered them and fried them rather than lose the day\'s takings. Quail eggs make kwek-kwek; chicken or duck eggs make tokneneng.',
+who:'流传最广的说法是 Cubao 一位没留下姓名的鸭仔蛋小贩。也有人说，是小饭馆把卖剩的鸭仔蛋裹面糊炸了，第二天接着卖。两种说法都没有文献能证实。|The best-known story credits an unnamed balut vendor in Cubao. Another says small eateries battered and fried leftover balut to sell the next day. No record confirms either.',
+why:'据说小贩打翻了蛋，舍不得扔，剥壳裹面糊炸了卖。用鹌鹑蛋的叫 kwek-kwek，用鸡蛋或鸭蛋的叫 tokneneng，这个词出自 1978 年的漫画《Batute》。|The vendor is said to have dropped the eggs, then peeled, battered and fried them rather than throw them out. Quail eggs make kwek-kwek; chicken or duck eggs make tokneneng, a word from the 1978 comic Batute.',
 sv:'4 人份 · 25 分钟|Serves 4 · 25 min',
 ing:['熟鹌鹑蛋 24 个|24 boiled quail eggs','面粉 120 g、玉米淀粉 40 g|Flour, 120 g; cornstarch, 40 g','胭脂树籽粉 1 大勺|1 tbsp annatto powder','泡打粉 1 小勺、盐|1 tsp baking powder; salt','水 180 ml|Water, 180 ml','蘸汁：醋、洋葱、黄瓜、辣椒|Dip: vinegar, onion, cucumber, chili'],
 st:['鹌鹑蛋剥壳，滚一层干面粉，面糊才挂得住。|Peel the eggs and roll in flour so the batter sticks.','其余粉类加水调成浓面糊。|Mix the rest into a thick batter.','用竹签串起蛋，裹满面糊。|Spear each egg and coat it well.','170°C 油炸 2 到 3 分钟，到外壳酥硬。|Fry at 170°C for 2 to 3 minutes until crisp.','趁热蘸醋汁。|Eat hot with the vinegar dip.'],
-src:['Wikipedia · Tokneneng|https://en.wikipedia.org/wiki/Tokneneng','Inquirer|https://opinion.inquirer.net/?p=110151']});
+src:['Wikipedia · Tokneneng|https://en.wikipedia.org/wiki/Tokneneng']});
 D({id:'taho',c:'snack',k:'folk',ap:1,ll:[120.974,14.602],n:'Taho|糖浆豆花|Silken tofu with syrup',p:'马尼拉|Manila',t:'福建豆花，换上了热带的糖|Hokkien tofu pudding, tropical syrup',
 yr:'年代不详|Date unknown',
-who:'没有单一发明者。名字来自福建话的“豆花／豆腐”，由福建移民带来。|No single inventor. The name comes from the Hokkien word for tofu and arrived with Hokkien migrants.',
+who:'没有单一发明者。名字来自福建话的“豆腐”，由福建移民带来。|No single inventor. The name comes from the Hokkien word for tofu and arrived with Hokkien migrants.',
 why:'移民的豆花遇上本地的红糖浆和西米珠。小贩挑着两只铝桶，清早沿街拉长声音喊“Tahooo”。|The migrants\' tofu pudding met local brown-sugar syrup and sago pearls. Vendors still carry it in two metal buckets, calling out a long "Tahooo" in the early morning.',
 sv:'4 人份 · 30 分钟|Serves 4 · 30 min',
 ing:['嫩豆腐 600 g|Silken tofu, 600 g','红糖 150 g|Brown sugar, 150 g','水 200 ml|Water, 200 ml','熟西米珠 1 杯|1 cup cooked sago pearls','香草精几滴|A few drops of vanilla'],
 st:['红糖加水小火煮 10 分钟成浓糖浆，关火滴香草精。|Simmer the sugar and water for 10 minutes into a syrup; add vanilla off the heat.','豆腐隔水蒸热，倒掉多余的水。|Steam the tofu until hot and drain.','用大勺片成薄片，盛进杯子。|Shave into cups with a wide spoon.','淋糖浆，放西米珠，趁热喝。|Add the syrup and sago. Eat warm.'],
 src:['Wikipedia · Taho|https://en.wikipedia.org/wiki/Taho','KPU Food History|https://wordpress.kpu.ca/foodhistory/2023/03/15/filipino-sweet-tofu-taho']});
-D({id:'pancitmalabon',c:'main',k:'folk',ll:[120.957,14.662],n:'Pancit Malabon|马拉翁海鲜粉|Seafood rice noodles',p:'大马尼拉 Malabon|Malabon, Metro Manila',t:'渔港当天的收获，全铺在面上|The day\'s catch, laid over noodles',
-yr:'年代不详|Date unknown',
-who:'没有单一发明者，当地人说是渔家主妇的手艺。老店 Rosy\'s 创办于 1946 年，现在叫 Mama Belen\'s Kitchenette，常被当成标准味道。|No single inventor; local lore credits fishermen\'s wives. Rosy\'s, founded in 1946 and now Mama Belen\'s Kitchenette, is often treated as the benchmark.',
-why:'Malabon 是渔港，虾、鱿鱼、牡蛎天天有。早期版本叫 pancit labong，用的是竹笋，不是米粉。|Malabon is a fishing port with shrimp, squid and oysters every day. An early version, pancit labong, used bamboo shoots in place of noodles.',
+D({id:'pancitmalabon',c:'main',k:'open',ll:[120.957,14.662],n:'Pancit Malabon|马拉翁海鲜粉|Seafood rice noodles',p:'大马尼拉 Malabon|Malabon, Metro Manila',t:'渔港当天的收获，全铺在面上|The day\'s catch, laid over noodles',
+yr:'1880 年代或 1900 年代初|1880s or early 1900s',
+who:'SBS 报道说，Malabon 人 Yolalia Delos Santos 在 1880 年代做出了用竹笋的 pansit labong，后代再改成今天的样子。一位主厨则告诉 GMA，它出自 1900 年代初坐电车上下班的工人。|SBS credits Yolalia Delos Santos of Malabon with pansit labong, a bamboo-shoot version, in the 1880s, later reworked by her descendants. A chef told GMA it came from workers who rode the Malabon tram in the early 1900s.',
+why:'一说是后代把竹笋换成米粉，浇上虾汤、蟹膏和胭脂树籽熬的橙黄酱汁；一说是工人照着西班牙海鲜饭的样子，用本地食材仿做。老店 Rosy\'s 创办于 1946 年，现在叫 Mama Belen\'s Kitchenette。|In one story the descendants swapped bamboo shoots for rice noodles and added an orange sauce of shrimp stock, crab fat and annatto. In the other, workers imitated Spanish paella with local ingredients. Rosy\'s, founded in 1946, is now Mama Belen\'s Kitchenette.',
 sv:'6 人份 · 50 分钟|Serves 6 · 50 min',
 ing:['粗米粉 500 g|Thick rice noodles, 500 g','虾 300 g、鱿鱼 200 g|Shrimp, 300 g; squid, 200 g','蟹黄酱 3 大勺|3 tbsp crab fat','胭脂树籽水 100 ml|Annatto water, 100 ml','熟鸭蛋或鸡蛋 3 个|3 boiled duck or chicken eggs','蒜酥、葱花、小青柠|Fried garlic, scallions, calamansi'],
 st:['米粉泡软，煮到弹牙，沥干。|Soak the noodles, boil until springy and drain.','虾头熬出一碗浓汤。|Simmer the shrimp heads into a cup of strong stock.','爆香蒜，放胭脂树籽水、虾汤和蟹黄酱，煮浓。|Fry garlic, add annatto water, stock and crab fat; reduce.','虾和鱿鱼快速烫熟。|Briefly cook the shrimp and squid.','酱汁拌匀米粉，铺上海鲜、蛋和蒜酥，挤小青柠。|Toss the noodles in the sauce, top with seafood, egg and garlic, and squeeze over calamansi.'],
@@ -154,12 +154,12 @@ st:['香蕉蒸软，压成泥。|Steam the bananas until soft, then mash.','小�
 src:['US National Park Service|https://www.nps.gov/articles/000/maria-ylagan-orosa.htm','Wikipedia · Banana ketchup|https://en.wikipedia.org/wiki/Banana_ketchup','Inquirer|https://lifestyle.inquirer.net/539045/history-banana-ketchup/']});
 D({id:'pastillas',c:'sweet',k:'folk',ll:[120.978,15.146],n:'Pastillas de Leche|水牛奶糖|Carabao milk candy',p:'布拉干省 San Miguel|San Miguel, Bulacan',t:'一颗奶糖，外面裹着一幅剪纸|A milk candy wrapped in paper lace',
 yr:'年代不详|Date unknown',
-who:'最早是 San Miguel 养水牛的农家自己做的，没有单一发明者。包糖的剪纸 pabalat 倒有代表人物：Luz Ocampo，剪了 70 多年。|Farm families who kept carabaos in San Miguel made it at home, so there is no single inventor. The cut-paper wrappers, pabalat, do have a master: Luz Ocampo, who made them for more than 70 years.',
+who:'最早是 San Miguel 养水牛的农家自己做的，没有单一发明者。包糖的剪纸 pabalat 倒有代表人物：Luz Ocampo，从小跟母亲学剪，85 岁时还在剪。|Farm families who kept carabaos in San Miguel made it at home, so there is no single inventor. The cut-paper wrappers, pabalat, do have a master: Luz Ocampo, who learned beside her mother as a girl and was still cutting at 85.',
 why:'水牛奶又浓又放不久，加糖熬干就能存。镇上从 2006 年起每年 5 月办 Pastillas 节。|Carabao milk is rich and spoils fast, and cooking it down with sugar made it keep. San Miguel has held a Pastillas Festival every May since 2006.',
 sv:'约 40 颗 · 50 分钟|Makes about 40 · 50 min',
 ing:['水牛奶或全脂牛奶 1 L|Carabao or whole milk, 1 L','糖 200 g|Sugar, 200 g','奶粉 100 g|Milk powder, 100 g','黄油 1 大勺|1 tbsp butter','细砂糖，裹外层|Fine sugar, for rolling'],
 st:['牛奶小火熬，不停搅，煮到剩三分之一。|Simmer the milk, stirring constantly, until reduced to a third.','放糖，继续搅到浓稠离锅。|Add the sugar and stir until it pulls away from the pan.','离火，拌入奶粉和黄油。|Off the heat, beat in the milk powder and butter.','放凉，搓成小圆条，滚砂糖。|Cool, roll into small logs and coat in sugar.','用薄纸包好。想讲究一点，就剪一条花边。|Wrap in thin paper. For the full effect, cut a lace tail.'],
-src:['Wikipedia · Pastillas|https://en.wikipedia.org/wiki/Pastillas','Inquirer|https://newsinfo.inquirer.net/?p=767320','Philippine Carabao Center|https://pcc.gov.ph/?p=11706']});
+src:['Wikipedia · Pastillas|https://en.wikipedia.org/wiki/Pastillas','Philstar · 2008|https://www.philstar.com/other-sections/starweek-magazine/2008/05/11/61483/matriarch-pabalat-nene-scissorhands','Wikipedia · Pabalat|https://en.wikipedia.org/wiki/Pabalat']});
 D({id:'empanada',c:'snack',k:'named',ll:[120.565,18.055],n:'Batac Empanada|巴塔克炸饺|Orange rice-flour empanada',p:'北伊罗戈省 Batac 市|Batac, Ilocos Norte',t:'橙色的皮，是 Batac 的记号|The orange shell says Batac',
 yr:'1960 年|1960',by:'Gloria “Glory” Cocson|Gloria "Glory" Cocson',
 who:'炸饺在她之前就有。Gloria“Glory”Aduana Cocson 先给嫂子的炸饺生意帮了两年忙，1960 年改良老配方，做出自己的 Glory\'s Empanada，成了巴塔克式的代表。2008 年，她获得北伊罗戈的 Gameng 终身成就奖。|The empanada was there before her. Gloria "Glory" Aduana Cocson spent two years helping in her sister-in-law\'s empanada business, then reworked the traditional recipe in 1960 as Glory\'s Empanada, now the best-known Batac style. She received Ilocos Norte\'s Gameng lifetime award in 2008.',
@@ -183,15 +183,15 @@ why:'院子里有什么菜就放什么：苦瓜、茄子、秋葵、豆角，用
 sv:'4 人份 · 35 分钟|Serves 4 · 35 min',
 ing:['小苦瓜 4 个、小茄子 5 根|4 small bitter melons and 5 small eggplants','秋葵 10 根、长豆角 1 把|10 okra and 1 bunch long beans','番茄 4 个、红葱 5 颗|4 tomatoes and 5 shallots','鱼酱 3 大勺|3 tbsp fermented fish paste','bagnet 或五花肉 200 g|Bagnet or pork belly, 200 g','姜 1 块|1 knob ginger'],
 st:['鱼酱加一碗水煮开，滤出汁。|Boil the fish paste in 1 cup water and strain.','锅底铺姜、红葱和番茄，上面码苦瓜、茄子、秋葵和豆角。|Layer ginger, shallots and tomato, then the other vegetables on top.','倒鱼酱汁，盖锅，小火煮 15 分钟。|Pour over the fish liquid, cover and cook on low for 15 minutes.','别用勺搅，端起锅颠几下，菜才不烂。|Don\'t stir; toss by shaking the pot so nothing breaks.','蔬菜起皱、汤汁快干时，放肉拌匀。|When the vegetables wrinkle and the liquid is nearly gone, add the pork.'],
-src:['Wikipedia · Pinakbet|https://en.wikipedia.org/wiki/Pinakbet','Inquirer|https://lifestyle.inquirer.net/?p=7219']});
+src:['Wikipedia · Pinakbet|https://en.wikipedia.org/wiki/Pinakbet']});
 D({id:'batilpatung',c:'main',k:'open',ll:[121.727,17.613],n:'Pancit Batil Patung|打蛋叠料面|Noodles with egg on top and in soup',p:'卡加延省土格加劳市|Tuguegarao, Cagayan',t:'一颗蛋铺上面，一颗蛋打进汤|One egg on top, one beaten into the soup',
-yr:'1960 到 1970 年代|1960s–1970s',
-who:'常见的说法是 Teyo\'s（也写作 Theo\'s）面馆在 1970 年代初定下了今天的样子。另有研究把源头推到 1960 年代的多家面馆，没有定论。|Teyo\'s Panciteria (also spelled Theo\'s) is often credited with today\'s version in the early 1970s. Other research points to several noodle houses in the 1960s, so the question is open.',
-why:'卡加延谷地养水牛，面馆就用水牛肉和牛骨汤。batil 是打散，指搅进汤里的蛋；patung 是叠放，指面上那一层料。|The Cagayan Valley raises carabao, so noodle houses used its meat and bones. Batil means beaten, for the egg in the soup; patung means placed on top, for the layers over the noodles.',
+yr:'1960 到 1980 年代成形|Took shape from the 1960s to the 1980s',
+who:'没有公认的发明者。有研究把源头追到 1960 年代土格加劳的多家面馆，1970 年代末才开始加荷包蛋。现在有名的老店 Criselda\'s 开于 1986 年。|No agreed inventor. Research traces it to several noodle houses in 1960s Tuguegarao, with the poached egg arriving only in the late 1970s. Criselda\'s, one of the well-known houses, opened in 1986.',
+why:'卡加延谷地养水牛，面馆就用水牛肉和牛骨汤。batil 是打散，指搅进汤里的蛋；patung 是放在上面，指盖在面上的那颗荷包蛋。1980 年代两样还能分开点，后来合在一起，成了菜名。|The Cagayan Valley raises carabao, so noodle houses used its meat and bones. Batil means beaten, for the egg stirred into the soup; patung means placed on top, for the poached egg on the noodles. In the 1980s you could order either one; later the pair became the name.',
 sv:'2 人份 · 30 分钟|Serves 2 · 30 min',
 ing:['新鲜 miki 面 300 g|Fresh miki noodles, 300 g','水牛肉末或牛肉末 200 g|Ground carabao or beef, 200 g','猪肝 80 g|Pork liver, 80 g','鸡蛋 4 个|4 eggs','豆芽、卷心菜各 1 杯|1 cup each bean sprouts and cabbage','牛骨汤 800 ml、酱油、洋葱|Beef stock, 800 ml; soy sauce; onion'],
 st:['肉末和猪肝用酱油、洋葱炒香，盛出。|Fry the beef and liver with soy sauce and onion; set aside.','用一碗牛骨汤焖熟面条，到收干。|Braise the noodles in a cup of stock until absorbed.','面装盘，叠豆芽、卷心菜、肉末，盖一个水波蛋。|Plate the noodles and layer on sprouts, cabbage, meat and a poached egg.','剩下的汤煮开，打入一颗蛋搅成蛋花汤。|Boil the remaining stock and swirl in a beaten egg.','面配汤，蘸酱油、洋葱和小青柠。|Serve with the soup and a dip of soy, onion and calamansi.'],
-src:['ResearchGate|https://www.researchgate.net/publication/362927583_Pansit_Batil-Patung_Remembering_how_it_all_began','7641 Islands|https://7641islands.ph/explore/tuguegaraos-staple-heres-where-to-get-pancit-batil-patung/','Radar|https://radar.ph/pancit-batil-patung-is-tuguegaraos-ultimate-comfort-food/']});
+src:['Radar|https://radar.ph/pancit-batil-patung-is-tuguegaraos-ultimate-comfort-food/','ABS-CBN|https://www.abs-cbn.com/life/10/04/18/carabeef-is-what-makes-this-pancit-unique','Philstar · 2011|https://www.philstar.com/lifestyle/food-and-leisure/2011/03/24/668734/pancit-soul']});
 D({id:'ubejam',c:'sweet',k:'named',ll:[120.609,16.42],n:'Good Shepherd Ube Jam|修道院紫薯酱|Convent purple yam jam',p:'碧瑶市|Baguio City',t:'一罐紫薯酱，供出成千上万学生|A jar of jam that sends children to school',
 yr:'1976 年|1976',by:'Fidelis Atienza 修女|Sister Fidelis Atienza',
 who:'善牧修女会的 Fidelis Atienza 修女 1976 年在碧瑶修道院做出了第一批。之后 Mary Assumption Ocampo 修女反复调整，定下了现在的配方。Atienza 2021 年去世，享年 102 岁。紫薯酱 ube halaya 本身更早就有。|Sister Fidelis Atienza of the Religious of the Good Shepherd made the first batches at the Baguio convent in 1976. Sister Mary Assumption Ocampo then refined them into today\'s recipe. Atienza died in 2021 at 102. Ube halaya itself is older.',
@@ -202,12 +202,12 @@ st:['紫薯带皮煮 40 分钟，去皮，趁热擦成细泥。|Boil the yams in
 src:['Rappler|https://www.rappler.com/philippines/sister-fidelis-atienza-nun-behind-good-shepherd-ube-jam-dies-march-20-2021/','GMA News|https://www.gmanetwork.com/news/lifestyle/content/780516/good-shepherd-ube-jam-creator-sr-fidelis-atienza-dies-at-102/story/','iFEX|https://www.ifexconnect.com/story/nun-of-the-above']});
 D({id:'habhab',c:'snack',k:'folk',ll:[121.557,14.113],n:'Pancit Habhab|蕉叶捧面|Noodles eaten off a leaf',p:'奎松省 Lucban|Lucban, Quezon',t:'不用筷子，不用叉子，用嘴凑上去|No chopsticks, no fork, just lean in',
 yr:'年代不详|Date unknown',
-who:'没有找到可靠的发明者记载。它是 Lucban 街头卖给干活的人吃的面，也叫 pancit Lucban。|No reliable record of an inventor. It is Lucban street food, first sold to workers, and is also called pancit Lucban.',
-why:'一张香蕉叶托着面，直接送进嘴里，省了碗筷。habhab 说的就是这种吃法。也有资料说名字来自煮面的手法。|A piece of banana leaf holds the noodles, which go straight to the mouth, so there is nothing to wash. Most say habhab describes that way of eating; one source ties it to the cooking method.',
+who:'没有找到可靠的发明者记载。它是 Lucban 街头小摊卖的点心，也叫 pancit Lucban。|No reliable record of an inventor. It is a snack from the street stalls of Lucban, and is also called pancit Lucban.',
+why:'一张香蕉叶托着面，直接送进嘴里，省了碗筷。habhab 说的就是这种吃法，也有人说是在学吃面的声音。|A piece of banana leaf holds the noodles, which go straight to the mouth, so there is nothing to wash. Habhab describes that way of eating; some say it imitates the sound.',
 sv:'4 人份 · 30 分钟|Serves 4 · 30 min',
 ing:['Lucban 干 miki 面 400 g|Dried Lucban miki noodles, 400 g','猪肉片 200 g、猪肝 100 g|Sliced pork, 200 g; liver, 100 g','佛手瓜 1 个、小白菜 1 把|1 chayote and 1 bunch pechay','高汤 700 ml、酱油 3 大勺|Stock, 700 ml; 3 tbsp soy sauce','甘蔗醋，淋面|Cane vinegar, for dousing','香蕉叶数张|Banana leaves'],
 st:['爆香蒜和洋葱，炒熟猪肉和猪肝。|Fry garlic and onion, then cook the pork and liver.','放佛手瓜翻炒，倒高汤和酱油煮开。|Add the chayote, then the stock and soy sauce.','下面条，翻拌到汤汁收干。|Add the noodles and toss until the liquid is absorbed.','关火前放小白菜。|Stir in the pechay at the end.','盛在香蕉叶上，淋醋，捧起来吃。|Serve on banana leaf, douse with vinegar, lift and eat.'],
-src:['Pepper.ph|https://www.pepper.ph/posts/pancit-history','Rappler|https://www.rappler.com/life-and-style/food-drinks/different-kinds-filipino-pancit/','Wikipedia · Lucban|https://en.wikipedia.org/wiki/Lucban']});
+src:['Panlasang Pinoy|https://panlasangpinoy.com/pancit-habhab-recipe/','Wikipedia · Pancit|https://en.wikipedia.org/wiki/Pancit','Rappler|https://www.rappler.com/life-and-style/food-drinks/different-kinds-filipino-pancit/']});
 D({id:'putocalasiao',c:'snack',k:'folk',ll:[120.358,16.012],n:'Puto Calasiao|迷你发糕|Bite-size rice cakes',p:'邦阿西楠省 Calasiao|Calasiao, Pangasinan',t:'陶缸里发酵出来的一口白|Small white clouds from an earthen jar',
 yr:'年代不详|Date unknown',
 who:'查不到创始人，也没有可靠的起始年份。如今主要由 Dinalaoan 村的人家制作。|No founder or reliable starting date is on record. Today it is made mainly by households in Barangay Dinalaoan.',
@@ -219,9 +219,9 @@ src:['Wikipedia · Calasiao|https://en.wikipedia.org/wiki/Calasiao','Wikivoyage 
 D({id:'uvud',c:'main',k:'folk',ll:[121.97,20.448],n:'Uvud Balls|蕉芯肉丸|Banana-pith meatballs',p:'巴坦内斯群岛 Basco|Basco, Batanes',t:'最北边的岛，连香蕉芯都不浪费|In the far north, even the banana stalk is dinner',
 yr:'年代不详|Date unknown',
 who:'没有单一发明者，是巴坦内斯群岛 Ivatan 人的家常菜。|No single inventor. It is home cooking of the Ivatan people of Batanes.',
-why:'起源没有文献记载。做法是把香蕉茎芯切碎，和一点猪肉、鱼肉搓成丸子，少量的肉就能做出一大锅。节庆时会用面包树叶包饭，和它一起分给大家，叫 vunung。|No document records how it began. Minced banana pith is stretched with a little pork and fish and rolled into balls, so a small amount of meat feeds many. At gatherings it joins rice in a leaf packet called vunung, shared with everyone.',
+why:'起源没有文献记载。把香蕉茎芯（也有人用根茎）切碎，和一点猪肉、鱼肉搓成丸子，少量的肉就能做出一大锅。节庆时，它和姜黄饭一起包进面包树叶，分给大家，叫 vunung，意思是“分享”。|No document records how it began. Minced banana pith, or the corm in some homes, is stretched with a little pork and fish and rolled into balls, so a small amount of meat feeds many. At gatherings it joins turmeric rice in a breadfruit-leaf packet called vunung, from a word for sharing.',
 sv:'4 人份 · 50 分钟|Serves 4 · 50 min',
 ing:['香蕉茎芯 500 g|Banana pith, 500 g','猪肉末 250 g|Ground pork, 250 g','熟鱼肉碎 100 g|Flaked cooked fish, 100 g','鸡蛋 1 个|1 egg','蒜、洋葱、盐、胡椒|Garlic, onion, salt, pepper','清汤 1 L|Broth, 1 L'],
 st:['香蕉芯切碎，加盐揉，挤干水分。|Mince the pith, rub with salt and squeeze dry.','和猪肉、鱼肉、蛋、蒜和洋葱拌匀。|Mix with the pork, fish, egg, garlic and onion.','搓成乒乓球大小。|Roll into ping-pong-size balls.','清汤煮开，放丸子，小火煮 20 分钟。|Simmer in the broth for 20 minutes.','配姜黄饭。|Serve with turmeric rice.'],
-src:['I am Aileen|https://iamaileen.com/batanes-food-ivatan/','Philippine Information Agency|https://mirror.pia.gov.ph/news/2023/06/30/batanes-celebrates-vunung-festival']});
+src:['I am Aileen|https://iamaileen.com/batanes-food-ivatan/','UP Resilience Institute|https://resilience.up.edu.ph/batanes-the-landscape-of-resilience/']});
 })();
